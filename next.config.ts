@@ -1,12 +1,7 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
-  // reactCompiler: true,
-
-  images:{
-    remotePatterns:[{hostname:"s710dmca33.ufs.sh",protocol:"https"}],
-  }
+  serverExternalPackages: ["argon2", "mysql2"],
 };
 
 export default nextConfig;
