@@ -1,36 +1,50 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+<div align="center">
 
-## Getting Started
+# 💼 CareerNest (JobPortal)
 
-First, run the development server:
+**A Full-Stack Role-Based Recruitment & Job Management Platform**
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+[![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://nextjs.org/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)](https://www.mysql.com/)
+[![Drizzle ORM](https://img.shields.io/badge/Drizzle_ORM-C5F74F?style=for-the-badge&logo=drizzle&logoColor=black)](https://orm.drizzle.team/)
+[![Zod](https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white)](https://zod.dev/)
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+</div>
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 📖 Overview
 
-## Learn More
+**CareerNest** is a full-stack web application designed to streamline hiring and job searching with dedicated, role-based workflows for **Applicants** and **Employers**. Built with **Next.js** and **TypeScript**, it ensures type-safe database operations using **MySQL & Drizzle ORM** alongside strict end-to-end form validation powered by **Zod**.
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## ✨ Key Features
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- 🔐 **Role-Based Access Control (RBAC) & Authentication:** Secure user authentication with strict route and feature protection separating Applicant and Employer permissions.
+- 🧑‍💼 **Employer Workflow:** Create, edit, and manage job listings, review incoming candidate applications, and track hiring pipelines.
+- 🎯 **Applicant Workflow:** Browse and filter job openings, view detailed job descriptions, and submit or track applications seamlessly.
+- 🗄️ **Type-Safe Database Layer:** Efficient relational queries, schema management, and migrations handled via **Drizzle ORM** and **MySQL**.
+- 🛡️ **End-to-End Schema Validation:** Reliable client- and server-side form handling using **Zod** to prevent malformed data entries.
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 🛠️ Tech Stack
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- **Framework:** Next.js (App Router)
+- **Language:** TypeScript
+- **Database:** MySQL
+- **ORM:** Drizzle ORM
+- **Validation:** Zod
+- **Styling:** Tailwind CSS
+
+---
+
+## 📸 Application Preview
+
+![CareerNest Preview](Screenshot%202026-10-12%20121455.png)
+
+> *Clean, responsive interface supporting both **Applicants** (Find Job & Application Tracking) and **Employers** (Post a Job & Candidate Management) via role-based access.*
+
+---
